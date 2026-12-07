@@ -40,8 +40,8 @@ Requires macOS 14 or newer · Apple Silicon and Intel · English and Portuguese 
 ## What you get
 
 - **Power panel**: charge limit with alerts, Discharge and Top Up, live energy flow, heat protection and your battery's real health in mAh.
-- **Notch island**: chip temperature, CPU, power, battery and a Spotify mini player (like, seek, volume).
-- **Full panel**: battery health, charger, live charts. Click the small icon in the island to pin it.
+- **Notch island**: chip temperature, CPU, power, battery and a Spotify mini player (like, seek, volume). Choose what shows next to the notch, or nothing.
+- **Full panel**: hover the menu bar icon for energy flow, battery health, charts, swap, fan, thermal state and the apps using the most CPU. Click it to pin it.
 - **Game overlay**: shows up over fullscreen games with the bottleneck diagnosis. ⌥⌘O shows/hides, ⌥⌘E minimizes.
 - **Updates**: Pulse checks here once a day; **⚙ › Check for updates…** any time. One click installs.
 
