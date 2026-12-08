@@ -40,14 +40,22 @@ Requires macOS 14 or newer · Apple Silicon and Intel · English and Portuguese 
 ## What you get
 
 - **Power panel**: charge limit with alerts, Discharge and Top Up, live energy flow, heat protection and your battery's real health in mAh.
-- **Notch island**: chip temperature, CPU, power, battery and a Spotify mini player (like, seek, volume). Choose what shows next to the notch (or nothing) and which monitors show the island. Screens without a notch get a tiny aurora slit at the top that opens it.
+- **Notch island**: chip temperature, CPU, power, battery and a Spotify mini player (like, seek, volume) tinted by the album art. Right-click the ♥ to save the song to a playlist. Your most urgent Reminders with a countdown, from the lists you pick. Choose what shows next to the notch (or nothing) and which monitors show the island. Screens without a notch get a tiny aurora slit at the top that opens it.
 - **Full panel**: hover the menu bar icon for energy flow, battery health, charts, swap, fan, thermal state and the apps using the most CPU. Click it to pin it.
 - **Game overlay**: shows up over fullscreen games with the bottleneck diagnosis. ⌥⌘O shows/hides, ⌥⌘E minimizes.
 - **Updates**: Pulse checks here once a day; **⚙ › Check for updates…** any time. One click installs.
 
 ## Permissions
 
-Asked once: **Automation › Spotify** (to read and control playback) and **Accessibility** (only for the ♥ like button).
+Nothing is asked to install or update. Each feature asks once, only when you use it, and updates keep the answer (every version is signed with the same certificate):
+
+- **Spotify**: connect your account (⚙ › Notch island › Connect to Spotify…) and nothing else is needed. Without an account: **Automation › Spotify** and, for the ♥, **Accessibility**.
+- **Reminders**: read only, when you click Allow in the island.
+- **Notifications**: only if you turn on the charge or heat alerts.
+
+## Security
+
+Every release is signed (Ed25519) and its app is code-signed with the Pulse certificate. Pulse and the installer refuse anything that doesn't match, so a swapped file on GitHub or on the way can't be installed. The Spotify login uses PKCE in your browser (Pulse never sees your password) and the access is kept in the macOS Keychain.
 
 ---
 
