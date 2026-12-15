@@ -43,13 +43,13 @@ Requires macOS 14 or newer · Apple Silicon and Intel · English and Portuguese 
 - **Notch island**: chip temperature, CPU, power, battery and a Spotify mini player (like, seek, volume) tinted by the album art. Right-click the ♥ to save the song to a playlist. Up to 5 Reminders from the lists you pick, most urgent first with a countdown. Choose what shows next to the notch (or nothing) and which monitors show the island. Screens without a notch get a tiny aurora slit at the top that opens it.
 - **Full panel**: hover the menu bar icon for energy flow, battery health, charts, swap, fan, thermal state and the apps using the most CPU. Click it to pin it.
 - **Game overlay**: shows up over fullscreen games with the bottleneck diagnosis, in the same look as the rest of Pulse. Press ⌥⌘F to measure the game's FPS and 1% low for 10 seconds. ⌥⌘O shows/hides, ⌥⌘E minimizes.
-- **Updates**: Pulse checks here once a day; **⚙ › Check for updates…** any time. One click installs.
+- **Updates**: Pulse checks here once a day and installs by itself when the Mac has been idle for 5 minutes, never during a game. If a new version doesn't open, the previous one comes back. Turn it off or update by hand in **⚙ › Check for updates…**.
 
 ## Permissions
 
 Nothing is asked to install or update. Each feature asks once, only when you use it, and updates keep the answer (every version is signed with the same certificate):
 
-- **Spotify**: connect your account (⚙ › Notch island › Connect to Spotify…) and nothing else is needed. Without an account: **Automation › Spotify** and, for the ♥, **Accessibility**.
+- **Spotify**: seeing the song, artist and cover needs no account and no permission. The play buttons and volume ask for **Automation › Spotify**, and the ♥ for **Accessibility**; connect your account instead (⚙ › Notch island) and neither is needed, plus you get playlists.
 - **Reminders**: read only, when you click Allow in the island.
 - **Notifications**: only if you turn on the charge or heat alerts.
 - **Screen Recording**: only for the game FPS (⌥⌘F). Pulse counts new frames for 10 seconds; nothing is recorded or saved.
