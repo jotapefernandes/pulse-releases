@@ -56,7 +56,9 @@ Nothing is asked to install or update. Each feature asks once, only when you use
 
 ## Security
 
-Every release is signed (Ed25519) and its app is code-signed with the Pulse certificate. Pulse and the installer refuse anything that doesn't match, so a swapped file on GitHub or on the way can't be installed. The Spotify login uses PKCE in your browser (Pulse never sees your password) and the access is kept in a file only your Mac account can read (not the Keychain, which would ask for your password after every update).
+Every release is signed (Ed25519) and its app is code-signed with the Pulse certificate. Pulse and the installer refuse anything that doesn't match, so a swapped file on GitHub or on the way can't be installed. The app is checked again at the moment it's swapped in. The Spotify login uses PKCE in your browser (Pulse never sees your password) and the access is kept in a file only your Mac account can read (not the Keychain, which would ask for your password after every update).
+
+Versions up to 4.14 also left a copy of that access, and of the songs you played, in the Mac's network cache (`~/Library/Caches`), inside your own account. 4.15 deletes it the first time it opens and no longer writes any network cache. If you connected Spotify on a Mac you no longer use, you can cut the access at [spotify.com/account/apps](https://www.spotify.com/account/apps).
 
 ---
 
