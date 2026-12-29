@@ -60,6 +60,10 @@ Every release is signed (Ed25519) and its app is code-signed with the Pulse cert
 
 Versions up to 4.14 also left a copy of that access, and of the songs you played, in the Mac's network cache (`~/Library/Caches`), inside your own account. 4.15 deletes it the first time it opens and no longer writes any network cache. If you connected Spotify on a Mac you no longer use, you can cut the access at [spotify.com/account/apps](https://www.spotify.com/account/apps).
 
+## License
+
+[MIT](LICENSE). Pulse is not affiliated with Spotify or Apple.
+
 ---
 
 <sub>Em português: este repositório guarda os downloads do Pulse. Para instalar, abra o Terminal, cole a linha acima e aperte Enter. O app também fala português (⚙ › Ajustes › Idioma / Language).</sub>
