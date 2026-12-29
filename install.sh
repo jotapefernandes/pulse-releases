@@ -24,6 +24,13 @@ main() {
   [ -d "$HOME/Applications/Pulse.app" ] && DEST="$HOME/Applications"
   mkdir -p "$DEST"
 
+  # never replace a newer Pulse with an older one (old releases are signed too)
+  NEW=$(defaults read "$TMP/Pulse.app/Contents/Info" CFBundleShortVersionString)
+  HAVE=$(defaults read "$DEST/Pulse.app/Contents/Info" CFBundleShortVersionString 2>/dev/null || echo 0)
+  if [ "$NEW" != "$HAVE" ] && [ "$(printf '%s\n%s\n' "$NEW" "$HAVE" | sort -V | tail -1)" = "$HAVE" ]; then
+    echo "You already have Pulse $HAVE, newer than the download ($NEW). Nothing was changed."; exit 1
+  fi
+
   echo "→ Installing to $DEST…"
   pkill -x Pulse 2>/dev/null && sleep 1 || true
   # the current copy only goes away after the new one is in place
